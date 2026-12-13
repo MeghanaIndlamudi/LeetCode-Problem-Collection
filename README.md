@@ -193,6 +193,7 @@ A personal collection of solutions to LeetCode problems that I've solved. This r
 | [1302-delete-characters-to-make-fancy-string](https://github.com/MeghanaIndlamudi/LeetCode-Problem-Collection/tree/master/1302-delete-characters-to-make-fancy-string) |
 | [1460-number-of-substrings-containing-all-three-characters](https://github.com/MeghanaIndlamudi/LeetCode-Problem-Collection/tree/master/1460-number-of-substrings-containing-all-three-characters) |
 | [1818-maximum-score-from-removing-substrings](https://github.com/MeghanaIndlamudi/LeetCode-Problem-Collection/tree/master/1818-maximum-score-from-removing-substrings) |
+| [1844-replace-all-digits-with-characters](https://github.com/MeghanaIndlamudi/LeetCode-Problem-Collection/tree/master/1844-replace-all-digits-with-characters) |
 | [1871-jump-game-vii](https://github.com/MeghanaIndlamudi/LeetCode-Problem-Collection/tree/master/1871-jump-game-vii) |
 | [1927-sum-game](https://github.com/MeghanaIndlamudi/LeetCode-Problem-Collection/tree/master/1927-sum-game) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/MeghanaIndlamudi/LeetCode-Problem-Collection/tree/master/2021-remove-all-occurrences-of-a-substring) |
